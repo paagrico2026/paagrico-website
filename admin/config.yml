@@ -5,7 +5,7 @@ backend:
   base_url: https://paagrico2026.webofficial.workers.dev
   auth_endpoint: api/auth
 site_url: https://paagrico2026.webofficial.workers.dev
-display_url:https://paagrico2026.webofficial.workers.dev
+display_url: https://paagrico2026.webofficial.workers.dev
 logo_url: /assets/paagrico-logo.png
 media_folder: assets/uploads
 public_folder: /assets/uploads
