@@ -1,11 +1,11 @@
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/YOUR-REPO-NAME   # CHANGE THIS
+  repo: paagrico2026/paagrico-website
   branch: main
-  base_url: https://YOUR-SITE.pages.dev       # CHANGE THIS (your Cloudflare Pages / custom domain)
+  base_url: https://paagrico2026.webofficial.workers.dev
   auth_endpoint: api/auth
-site_url: https://YOUR-SITE.pages.dev         # CHANGE THIS
-display_url: https://YOUR-SITE.pages.dev      # CHANGE THIS
+site_url: https://paagrico2026.webofficial.workers.dev
+display_url:https://paagrico2026.webofficial.workers.dev
 logo_url: /assets/paagrico-logo.png
 media_folder: assets/uploads
 public_folder: /assets/uploads
