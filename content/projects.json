@@ -1,0 +1,102 @@
+{
+ "items": [
+  {
+   "title": "Agarwood Industry Development",
+   "status": "ongoing",
+   "description": "Promoting agarwood cultivation, propagation, inoculation, harvesting, and marketing."
+  },
+  {
+   "title": "Coffee Industry Development",
+   "status": "ongoing",
+   "description": "Supporting coffee farming, processing, and value-added product development."
+  },
+  {
+   "title": "Agricultural Training and Skills Development",
+   "status": "ongoing",
+   "description": "Providing training and educational opportunities for farmers and agripreneurs."
+  },
+  {
+   "title": "International Agricultural Collaboration",
+   "status": "ongoing",
+   "description": "Establishing international partnerships for knowledge exchange and agricultural technology transfer."
+  },
+  {
+   "title": "Agricultural Research and Development",
+   "status": "ongoing",
+   "description": "Supporting scientific research and innovative agricultural practices."
+  },
+  {
+   "title": "Environmental Conservation",
+   "status": "ongoing",
+   "description": "Promoting tree planting, sustainable agroforestry, and climate change mitigation."
+  },
+  {
+   "title": "Agarwood and Coffee Training and Seminar, Bacuag, Surigao del Norte",
+   "status": "upcoming",
+   "date": "2027-01-15"
+  },
+  {
+   "title": "Agarwood Training, La Paz, Agusan del Sur",
+   "status": "upcoming",
+   "date": "2027-01-30"
+  },
+  {
+   "title": "International Agricultural Training and Technology Transfer",
+   "status": "upcoming",
+   "timeline": "Schedule to be announced"
+  },
+  {
+   "title": "Expansion of Agarwood and Coffee Training Programs",
+   "status": "upcoming",
+   "timeline": "Proposed for 2027"
+  },
+  {
+   "title": "Agricultural Research and Partnership Development",
+   "status": "upcoming",
+   "timeline": "Proposed for 2027"
+  },
+  {
+   "title": "CARAGA Agarwood Consultative Meeting",
+   "status": "completed",
+   "date": "2026-08-28"
+  },
+  {
+   "title": "Tree Planting Activity at Bood Promontory",
+   "status": "completed",
+   "date": "2026-10-10"
+  },
+  {
+   "title": "PAAGRICO and Caraga State University Project CarGAR Fieldwork",
+   "status": "completed",
+   "date": "2026-10-28"
+  },
+  {
+   "title": "Agarwood Training at ECRJ Dragon Fruit Farm, Butuan City",
+   "status": "completed",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "Project Results Sharing and Focus Group Discussion",
+   "status": "completed",
+   "date": "2026-11-20"
+  },
+  {
+   "title": "International Coffee and Agarwood Training in Vietnam",
+   "status": "completed",
+   "timeline": "November 23–28, 2026",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Vietnam Agarwood Nursery and Coffee Farm Visits",
+   "status": "completed",
+   "timeline": "November 2026",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Vietnam Agarwood Processing and Distillery Learning Visit",
+   "status": "completed",
+   "timeline": "November 2026",
+   "date": "2026-11-26"
+  }
+ ]
+}

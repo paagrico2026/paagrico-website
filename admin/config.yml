@@ -1,0 +1,82 @@
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/YOUR-REPO-NAME   # CHANGE THIS
+  branch: main
+  base_url: https://YOUR-SITE.pages.dev       # CHANGE THIS (your Cloudflare Pages / custom domain)
+  auth_endpoint: api/auth
+site_url: https://YOUR-SITE.pages.dev         # CHANGE THIS
+display_url: https://YOUR-SITE.pages.dev      # CHANGE THIS
+logo_url: /assets/paagrico-logo.png
+media_folder: assets/uploads
+public_folder: /assets/uploads
+collections:
+  - name: projects
+    label: Projects
+    files:
+      - name: projects
+        label: "Projects (ongoing, upcoming, completed)"
+        file: content/projects.json
+        fields:
+          - label: Projects
+            name: items
+            widget: list
+            summary: "{{fields.status}}: {{fields.title}}"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - label: Status
+                name: status
+                widget: select
+                options:
+                  - {label: Ongoing, value: ongoing}
+                  - {label: "Upcoming (incoming)", value: upcoming}
+                  - {label: "Completed (outgoing)", value: completed}
+              - {label: Description, name: description, widget: text, required: false}
+              - {label: Date, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false}
+              - {label: "Timeline text (optional)", name: timeline, widget: string, required: false, hint: "Shown instead of the date, e.g. 'Proposed for 2027' or 'November 23-28, 2026'"}
+              - {label: Photo, name: image, widget: image, required: false}
+  - name: news
+    label: "News & Updates"
+    files:
+      - name: news
+        label: "News, announcements and events"
+        file: content/news.json
+        fields:
+          - label: Posts
+            name: items
+            widget: list
+            summary: "{{fields.type}}: {{fields.title}}"
+            fields:
+              - label: Type
+                name: type
+                widget: select
+                options:
+                  - {label: Announcement, value: announcement}
+                  - {label: Event, value: event}
+              - {label: Title, name: title, widget: string}
+              - {label: Date, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false}
+              - {label: "Date text (optional)", name: timeline, widget: string, required: false, hint: "Shown instead of the date, e.g. 'January 15-16, 2027'"}
+              - {label: Details, name: details, widget: text, required: false, hint: "Each new line stays on its own line. Good for venue, time, fee."}
+              - {label: Photo, name: image, widget: image, required: false}
+              - {label: "Link (optional)", name: link, widget: string, required: false}
+  - name: partners
+    label: "Partners & Logos"
+    files:
+      - name: partners
+        label: "Partners (international and local)"
+        file: content/partners.json
+        fields:
+          - label: Partners
+            name: items
+            widget: list
+            summary: "{{fields.scope}}: {{fields.name}}"
+            fields:
+              - {label: Name, name: name, widget: string}
+              - label: Where
+                name: scope
+                widget: select
+                options:
+                  - {label: International, value: international}
+                  - {label: "Local / Philippines", value: local}
+              - {label: "Area of collaboration", name: area, widget: string, required: false, hint: "Shown in the partner table. Leave empty to show the logo only."}
+              - {label: Logo, name: logo, widget: image, required: false, hint: "PNG with transparent background looks best"}
+              - {label: "Website (optional)", name: website, widget: string, required: false}

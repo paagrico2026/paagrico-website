@@ -1,0 +1,65 @@
+{
+ "items": [
+  {
+   "name": "ASEAN Sports and Events Inc.",
+   "scope": "international",
+   "logo": "/assets/asean-sports-events-logo.jpg"
+  },
+  {
+   "name": "Amazing Coffee Import Export Joint Stock Company, Vietnam",
+   "scope": "international",
+   "area": "Coffee cultivation, processing, and agricultural knowledge exchange"
+  },
+  {
+   "name": "Agarwood Vietnam Production Company Ltd.",
+   "scope": "international",
+   "area": "Agarwood cultivation and production technology"
+  },
+  {
+   "name": "Binh Nghia Agarwood Co., Ltd., Vietnam",
+   "scope": "international",
+   "area": "Agarwood processing, distillation, and product development"
+  },
+  {
+   "name": "BIOREMAKE Company Limited, Vietnam",
+   "scope": "international",
+   "area": "Proposed agricultural and business collaboration"
+  },
+  {
+   "name": "Climate Change Commission Philippines",
+   "scope": "local",
+   "area": "Environmental conservation and climate change initiatives",
+   "logo": "/assets/climate-change-commission-logo.jpg"
+  },
+  {
+   "name": "Cooperative Development Authority (CDA)",
+   "scope": "local",
+   "area": "Cooperative development"
+  },
+  {
+   "name": "Farmers Agarwood Agriculture Cooperative",
+   "scope": "local",
+   "area": "Agarwood industry development"
+  },
+  {
+   "name": "Caraga State University (CSU)",
+   "scope": "local",
+   "area": "Agricultural research and development"
+  },
+  {
+   "name": "Philippine Coconut Authority (PCA)",
+   "scope": "local",
+   "area": "Agricultural development"
+  },
+  {
+   "name": "Department of Environment and Natural Resources (DENR)",
+   "scope": "local",
+   "area": "Environmental conservation and sustainable natural resource management"
+  },
+  {
+   "name": "Local Government Units (LGUs)",
+   "scope": "local",
+   "area": "Community development and agricultural training"
+  }
+ ]
+}
