@@ -1,1 +1,11 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>PAAGRICO Admin</title></head><body><script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>PAAGRICO Admin</title><link rel="icon" href="/assets/paagrico-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="admin.css"></head><body>
+<div class="login" id="login"><form id="lf"><div class="sun"><img src="/assets/paagrico-logo.png" alt="PAAGRICO seal"></div><h1>Admin</h1><p class="lede">Sign in to update projects, news and partners.</p>
+<div class="f"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" required autofocus></div><p class="err" id="le" role="alert"></p><button class="btn">Sign in</button></form></div>
+<div id="app" hidden><header><div class="bar"><a class="brand" href="/admin/"><img src="/assets/paagrico-logo.png" alt=""><span>PAAGRICO Admin</span></a><div class="acts"><a href="/" target="_blank" rel="noopener">View site</a><button class="btn alt sm" id="out">Log out</button></div></div></header>
+<main class="wrap"><nav class="tabs" id="tabs"></nav><div class="head"><div><h1 id="st"></h1><p id="sd"></p></div><div class="hb"><button class="btn alt" id="add">+ Add new</button><button class="btn" id="pub">Publish changes</button></div></div>
+<div class="chips" id="chips"></div><div id="list"></div><p id="msg" role="status"></p></main>
+<div id="scrim" hidden></div><aside class="drawer" id="drawer" hidden><form id="df"><h2 id="dt"></h2><div id="fields"></div><div class="dact"><button type="button" class="btn alt" id="dc">Cancel</button><button class="btn">Save item</button></div></form></aside></div>
+<script src="admin.js"></script></body></html>
