@@ -39,7 +39,8 @@ else if(d.r){const h=$(`#fields [name="${d.r}"]`);h.value="";const pv=b.parentEl
 $("#add").onclick=()=>openF(-1);$("#dc").onclick=closeF;$("#scrim").onclick=closeF;
 $("#df").onsubmit=e=>{e.preventDefault();const o={};new FormData(e.target).forEach((v,k)=>{v=String(v).trim();if(v)o[k]=v});D[tab][ed<0?D[tab].length:ed]=o;dirty[tab]=1;closeF();render()};
 $("#pub").onclick=async()=>{const b=$("#pub");b.disabled=true;say("Publishing…");try{await api("content?name="+tab,{method:"PUT",body:{items:D[tab]}});dirty[tab]=0;say("Published. Your website updates in about a minute.","ok")}catch(e){fail(e)}b.disabled=false;render()};
-$("#lf").onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector("button");b.disabled=true;$("#le").textContent="";try{await api("login",{method:"POST",body:{password:$("#pw").value}});$("#pw").value="";show(true);D={};load()}catch(x){$("#le").textContent=x.message}b.disabled=false};
+$("#lf").onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector("button");b.disabled=true;$("#le").textContent="";try{await api("login",{method:"POST",body:{password:$("#pw").value}});$("#pw").value="";$("#pw").type="password";$("#eye").classList.remove("on");show(true);D={};load()}catch(x){$("#le").textContent=x.message}b.disabled=false};
 $("#out").onclick=async()=>{await api("logout",{method:"POST"}).catch(()=>{});D={};dirty={};show(false)};
 window.onbeforeunload=e=>Object.values(dirty).some(Boolean)?(e.preventDefault(),""):undefined;
 api("session").then(()=>{show(true);load()}).catch(()=>show(false));
+$("#eye").onclick=()=>{const i=$("#pw"),s=i.type==="password",b=$("#eye");i.type=s?"text":"password";b.classList.toggle("on",s);b.setAttribute("aria-pressed",s);b.setAttribute("aria-label",s?"Hide password":"Show password");i.focus()};
